@@ -1,0 +1,20 @@
+{
+  "name": "bx_python",
+  "package": "bx-python",
+  "version": "1.0.0",
+  "title": "مكتبة bx_python — مكتبة bx للغة APL للغة APL",
+  "description": "مكتبة bx للغة APL. كلمات عربية للغة APL تلف حزمة bx.",
+  "entry": "bx_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bx-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bx_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bx_python"
+}
